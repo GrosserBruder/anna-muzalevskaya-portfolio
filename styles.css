@@ -56,6 +56,7 @@
   .contact { color:#f8f6ed; background:#28483a; border-color:#28483a; }
   .contact .eyebrow { color:#e4d7b6; }
   .contact p:not(.eyebrow) { max-width:64ch; margin-top:16px; }
+  .contact a { color:inherit; overflow-wrap:anywhere; }
   .footer { border-top:1px solid var(--line); color:var(--muted); font-size:.93rem; }
   .footer .wrap { padding-block:25px; display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between; }
   @media(max-width:650px) { .grid { grid-template-columns:1fr; } .actions { align-items:flex-start; flex-direction:column; } }
